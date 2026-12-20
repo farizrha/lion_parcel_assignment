@@ -1,0 +1,12 @@
+image_name,image_url,file_size_bytes,width,height,blur_score,blur_threshold,is_blurred,status,result,model,duration_ms,processed_at
+Gambar1.jpg,http://localhost/Gambar1.jpg,44940,1152,2048,111.3301,100.0,false,described,"A quiet, rain-soaked street at night reflects bright shop lights, with trees and parked scooters along the roadside.",gpt-6-luna,2961.92,2026-12-20T16:14:12.512996+00:00
+Gambar10.jpg,http://localhost/Gambar10.jpg,35218,1080,1920,121.4323,100.0,false,described,"A quiet, wet street at night is illuminated by bright lights, with trees, parked scooters, and a small shop along the roadside.",gpt-6-luna,1904.07,2026-12-20T16:14:15.475268+00:00
+Gambar11.jpg,http://localhost/Gambar11.jpg,34166,1148,2040,110.7495,100.0,false,described,A nighttime roadside food stall glows beneath a bright sign as cars pass under a streetlight.,gpt-6-luna,1876.32,2026-12-20T16:14:17.379311+00:00
+Gambar2.jpg,http://localhost/Gambar2.jpg,77915,1080,1920,1534.7688,100.0,false,described,"A quiet residential lane lined with homes, greenery, utility poles, and overhead wires under a cloudy sky.",gpt-6-luna,1791.1,2026-12-20T16:14:19.256848+00:00
+Gambar3.jpg,http://localhost/Gambar3.jpg,39132,1125,2000,260.7997,100.0,false,described,"A quiet residential street with a parked scooter, modest buildings, overhead wires, and a cloudy sky.",gpt-6-luna,1750.79,2026-12-20T16:14:21.048363+00:00
+Gambar4.jpg,http://localhost/Gambar4.jpg,25240,1080,1920,47.6008,100.0,true,blur,blur,,41.65,2026-12-20T16:14:22.798307+00:00
+Gambar5.jpg,http://localhost/Gambar5.jpg,34762,1080,1920,98.244,100.0,true,blur,blur,,29.92,2026-12-20T16:14:22.840014+00:00
+Gambar6.jpg,http://localhost/Gambar6.jpg,30460,1152,2048,57.0308,100.0,true,blur,blur,,33.17,2026-12-20T16:14:22.869268+00:00
+Gambar7.jpg,http://localhost/Gambar7.jpg,84993,1488,1984,416.7555,100.0,false,described,"A quiet, brightly lit neighborhood lane at night has flowering plants, a parked scooter, two cats, and a person standing nearby.",gpt-6-luna,2059.85,2026-12-20T16:14:22.904768+00:00
+Gambar8.jpg,http://localhost/Gambar8.jpg,44961,1080,1920,410.4235,100.0,false,described,"A motorcyclist rides down a quiet residential street lined with buildings, parked vehicles, and overhead utility wires.",gpt-6-luna,1852.66,2026-12-20T16:14:24.963935+00:00
+Gambar9.jpg,http://localhost/Gambar9.jpg,21916,1080,1920,18.3107,100.0,true,blur,blur,,19.4,2026-12-20T16:14:26.815609+00:00

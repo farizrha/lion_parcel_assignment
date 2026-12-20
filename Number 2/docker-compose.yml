@@ -1,0 +1,21 @@
+services:
+  question2-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: question2-api
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-6-luna}
+      BLUR_THRESHOLD: ${BLUR_THRESHOLD:-100}
+      IMAGES_DIR: /app/images
+      OUTPUT_DIR: /app/output
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost}
+      PYTHONPATH: /app
+    ports:
+      - "80:80"
+    volumes:
+      - ./images:/app/images
+      - ./output:/app/output
+    restart: unless-stopped
